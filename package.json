@@ -1,13 +1,25 @@
 {
   "name": "massna-laptop-store",
   "version": "1.0.0",
-  "description": "Full stack laptop store",
+  "description": "Full-stack laptop store with React, Tailwind CSS, Express and MongoDB",
+  "keywords": [
+    "laptop-store",
+    "ecommerce",
+    "mern-stack",
+    "react",
+    "tailwindcss",
+    "express",
+    "mongodb"
+  ],
+  "author": "Massna Ijaz (https://massna-ijaz-portfolio.vercel.app)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/massna-ijaz/massna-laptop-store.git"
+  },
   "scripts": {
     "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
     "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\""
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "dependencies": {
     "concurrently": "^9.1.2"

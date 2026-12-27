@@ -2,6 +2,21 @@
   "name": "frontend",
   "private": true,
   "version": "0.0.0",
+  "description": "React and Tailwind CSS storefront for Massna Laptop Store",
+  "keywords": [
+    "laptop-store",
+    "ecommerce",
+    "react",
+    "vite",
+    "react-router",
+    "tailwindcss"
+  ],
+  "author": "Massna Ijaz (https://massna-ijaz-portfolio.vercel.app)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/massna-ijaz/massna-laptop-store.git",
+    "directory": "frontend"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
